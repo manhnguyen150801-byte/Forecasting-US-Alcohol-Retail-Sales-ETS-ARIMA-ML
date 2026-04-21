@@ -6,6 +6,8 @@ The notebook analyses monthly US retail sales for beer, wine, and liquor stores 
 
 **Best model:** SARIMA(2,1,2)(1,0,2)[12] — MAPE **2.3%** on a 24-month hold-out test set.
 
+![Training data time plot](outputs/figures/time_plot_training.png)
+
 ---
 
 ## Dataset
@@ -47,6 +49,8 @@ Full metadata and formal citation: [`data/data_description.md`](data/data_descri
 
 ## Analysis Steps
 
+![Seasonal plot](outputs/figures/seasonal_plot.png)
+
 The notebook covers the eight steps required by the assignment:
 
 1. **Train / test split** — last 24 months (Feb 2024 – Jan 2026) held out as the test set
@@ -68,6 +72,8 @@ The notebook covers the eight steps required by the assignment:
 | ETS(M,A,M) | 224.9 | 183.5 | 3.0 |
 | XGBoost | 292.2 | 235.2 | 3.9 |
 | NNAR (MLP) | 1863.5 | 1413.3 | 23.7 |
+
+![Final out-of-sample forecast](outputs/figures/oos_forecast_final.png)
 
 SARIMA outperforms on every metric. Its Ljung-Box test confirms white-noise residuals (p ≈ 1.0 at lags 12 and 24). ETS residuals still contain significant autocorrelation at the same lags, making SARIMA the clear final choice.
 
