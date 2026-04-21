@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Conda
+*.conda
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artefacts (large serialised files)
+outputs/models/*.pkl
+outputs/models/*.joblib
+outputs/models/*.h5
+
+# MLflow
+mlruns/
+
+# Keep placeholder files
+!outputs/figures/.gitkeep
+!outputs/models/.gitkeep
